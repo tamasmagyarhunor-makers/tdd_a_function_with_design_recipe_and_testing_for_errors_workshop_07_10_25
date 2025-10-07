@@ -1,0 +1,2 @@
+class EmptyNameListException(Exception):
+    pass

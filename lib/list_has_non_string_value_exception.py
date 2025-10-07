@@ -1,0 +1,2 @@
+class ListHasNonStringValueException(Exception):
+    pass
